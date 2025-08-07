@@ -1,0 +1,11 @@
+CXX = g++
+CXXFLAGS = -std=c++17 -Wall
+SRC = src/main.cpp
+TARGET = hello-world
+
+all:
+	$(CXX) $(CXXFLAGS) $(SRC) -o $(TARGET)
+
+clean:
+	rm -f $(TARGET)
+
